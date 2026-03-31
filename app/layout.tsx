@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lighting-studio.vercel.app'
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lighting-studio-eight.vercel.app'
 const SITE_NAME = 'Lighting Studio'
 
 export const viewport: Viewport = {
@@ -120,7 +120,9 @@ export const metadata: Metadata = {
   },
 
   other: {
-    'google-site-verification': process.env.GOOGLE_SITE_VERIFICATION || '',
+    'mobile-web-app-capable': 'yes',
+    'apple-mobile-web-app-capable': 'yes',
+    'apple-mobile-web-app-status-bar-style': 'black-translucent',
   },
 }
 

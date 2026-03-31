@@ -1,0 +1,36 @@
+# Lighting Studio
+
+> Free interactive portrait lighting simulator with real-time 3D preview.
+
+Lighting Studio is a web-based tool for photographers to design and visualize portrait lighting setups. It runs entirely in the browser with no sign-up required.
+
+## What it does
+
+- Lets you place virtual lights around a 3D head model and see the lighting result in real time
+- Provides 14 professional light modifiers: Softbox (S/M/L), Octabox, Stripbox, Beauty Dish, Shoot-Through Umbrella, Reflective Umbrella, Snoot, Barn Doors, Fresnel, Ring Light, Bare Bulb, and Scrim
+- Includes 9 classic portrait lighting presets: Rembrandt, Butterfly/Paramount, Split, Loop, Clamshell, Rim/Backlight, High Key, Dramatic Low Key, and Film Noir
+- Supports honeycomb grids (10°, 20°, 30°, 40°) on compatible modifiers
+- Features an interactive 2D overhead diagram for positioning lights via drag-and-drop
+- Allows control over intensity, color temperature (2000-10000K), height, distance, angle, and feather for each light
+- Includes model customization (skin tone, eye color) and background distance control
+- Supports export as PNG and has both Spanish and English interfaces
+- Responsive design works on desktop, tablet, and mobile
+
+## Who it's for
+
+- Portrait photographers planning studio lighting setups
+- Photography students learning lighting techniques
+- Cinematographers and videographers
+- Anyone interested in understanding how light shapes the human face
+
+## Technical details
+
+- Built with Next.js, React, Three.js (React Three Fiber), and TypeScript
+- Uses physically-based materials for realistic light interaction
+- Light modifiers produce accurate beam shapes (rectangular for stripbox, square for softbox)
+- No backend required — runs entirely client-side
+
+## Links
+
+- App: https://lighting-studio-eight.vercel.app
+- Author: Christian Chunga (https://christianchunga.com)
